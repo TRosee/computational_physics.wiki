@@ -1,4 +1,4 @@
 Welcome to the computational_physics wiki!
-# Overview
+### Overview
 
-Computational Physics - The class I'm dreading most this semester as someone who can't code to save my life.
+Computational Physics - The class I'm dreading most this semester as someone who can't code to save my life. (No offense)
