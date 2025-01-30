@@ -4,13 +4,17 @@
 
  A few examples of code we practiced were:
 
-Fixing broken code
+Fixing broken code:
 - For this, we simply changed broken code in order to get the desired output.
 Formatting print statements
 
-Formatted Printing
-- 
- Dealing with for loops and while loops
+Formatted Printing:
+- In this section, we use print statements to print variables and limit the precision of the numbers we print.
+ 
+Lists:
+- Here, we practiced creating and printing out lists in order to check our understanding.
+
+Dealing with for loops and while loops
 Conditionals
 - Functions
 - Plotting
