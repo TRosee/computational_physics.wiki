@@ -16,10 +16,17 @@ Ex:
 
 fib = [1,2,3,5,8,13,21,34,55,84]
 - This creates a list named "fib".
-
 Dealing with for loops and while loops:
--
+- While loops are used to execute a block of code as long as certain conditions are true.
+- For loops are used to repeat code until a certain condition was met.
 
+While loop ex:
+
+current_value = 0
+while current_value <=10:
+  print(current_value)
+  current_value +=2
+- This prints out an even list of numbers from 0-10
 Conditionals
  Functions
 Plotting
