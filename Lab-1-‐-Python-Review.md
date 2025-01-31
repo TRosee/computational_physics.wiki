@@ -14,8 +14,8 @@ Lists:
 - Here, we practiced creating and printing out lists in order to check our understanding.
 Ex:
 
-fib = [1,2,3,5,8,13,21,34,55,84]
-**This creates a list named "fib".**
+<img width="280" alt="image" src="https://github.com/user-attachments/assets/bea2d727-42c7-479d-b776-74e40ef4a473" />
+- This creates a list named "fib".
 
 Dealing with for loops and while loops:
 - While loops are used to execute a block of code as long as certain conditions are true.
@@ -32,20 +32,8 @@ Conditionals:
 - Functions are great for reusing code and making a script not as redundant. It also helps code readability and organization. Here, we tested using them.
 Function ex:
 
-def feet2miles(x=100):
- miles = x/5280
- return f'{miles} miles'
-
-
-m = feet2miles(5280)
-print(m) # Should be 1
-
-m = feet2miles(1)
-print(m)
-
-m = feet2miles(1000)
-print(m)
-**- This gives the number of miles per number of feet we enter.**
+<img width="341" alt="image" src="https://github.com/user-attachments/assets/0898b070-f32f-4dc9-86c2-29e1a4bd93e0" />
+- This gives the number of miles per number of feet we enter.
 
 Plotting
 
