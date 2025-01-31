@@ -13,6 +13,7 @@ Formatted Printing:
 Lists:
 - Here, we practiced creating and printing out lists in order to check our understanding.
 Ex:
+
 _fib = [1,2,3,5,8,13,21,34,55,84]_
 - This creates a list named "fib".
 
