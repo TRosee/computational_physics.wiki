@@ -10,11 +10,15 @@ Formatting print statements
 
 Formatted Printing:
 - In this section, we use print statements to print variables and limit the precision of the numbers we print.
- 
 Lists:
 - Here, we practiced creating and printing out lists in order to check our understanding.
+Ex:
+_fib = [1,2,3,5,8,13,21,34,55,84]_
+- This creates a list named "fib".
 
-Dealing with for loops and while loops
+Dealing with for loops and while loops:
+-
+
 Conditionals
-- Functions
-- Plotting
+ Functions
+Plotting
