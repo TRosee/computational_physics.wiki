@@ -1,0 +1,2 @@
+Background:
+- An ordinary differential equation(ODE) is differential equation dependent on a single independent variable. A Taylor expansion is an infinite sum of terms that are expressed in terms of a function's derivatives at a single point. The point of a Taylor expansion is to simplify complex equations and understand how they behave at certain points.
