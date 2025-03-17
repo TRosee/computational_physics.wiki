@@ -18,4 +18,4 @@ It then returns tarr, xarr, yarr, xvarr, vyarr
 
 4. The _make-plots_ is next. The purpose of this function is to create the graphs once we call it later on. We make three separate graphs with this, which are its x and y positions, its distance vs. time, and its velocity vs. time. It takes in tarr, xarr, yarr, vxarr, and vyarr. We also utilize plt.subplot in this function to keep the graphs in the same image. For the first graph(x and y), we use plt.scatter while the others just use plt.plot.
 
-5. We finally get to our main function, accordingly named _main_. Here, we call all the other functions we set up previously. For the inputs, we use x0, y0, v0x, v0y, tmax, dt, and cromer=True.
+5. We finally get to our main function, accordingly named _main_. Here, we call all the other functions we set up previously. For the inputs, we use x0, y0, v0x, v0y, tmax, dt, and cromer=True. We call initialize, calculate, and make-plots
