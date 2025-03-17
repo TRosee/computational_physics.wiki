@@ -1,0 +1,1 @@
+The goal of this lab was to plot Earth's orbit. Along with that, we plotted its distance and velocity. We did this by creating functions and implementing the Euler-Cromer method, since Euler method alone would not work. 
